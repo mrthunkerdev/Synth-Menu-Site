@@ -3,55 +3,36 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Synth — Gorilla Tag mod menu</title>
+  <title>Synth</title>
   <meta name="description" content="Download Synth Reborn and Synth External.">
-  <meta name="theme-color" content="#09080d">
+  <meta name="theme-color" content="#07060b">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="wrap nav">
-      <a class="brand" href="index.html">Synth<span>.</span></a>
-      <a class="btn btn-secondary btn-sm" href="https://discord.gg/synthreborn" target="_blank" rel="noopener">Discord</a>
-    </div>
-  </header>
+  <div class="bg" aria-hidden="true">
+    <span class="orb orb-pink"></span>
+    <span class="orb orb-violet"></span>
+    <span class="orb orb-blue"></span>
+  </div>
 
   <main>
-    <div class="wrap home">
-      <p class="eyebrow">Gorilla Tag mod menu</p>
-      <h1>Synth</h1>
-      <p class="lead">A clean Gorilla Tag mod menu and desktop shell.</p>
-
-      <div class="download-grid">
-        <article class="download-card">
-          <div class="card-top">
-            <h2>Synth Reborn</h2>
-            <span class="version">v1.2.1</span>
-          </div>
-          <p>In-game menu. Install BepInEx and drop the DLL into your plugins folder.</p>
-          <p class="file">ofx.Template.dll &middot; 870 KB</p>
-          <a class="btn btn-primary" href="downloads/ofx.Template.dll" download>Download Menu</a>
-        </article>
-        <article class="download-card">
-          <div class="card-top">
-            <h2>Synth External</h2>
-            <span class="version">v1.3.0</span>
-          </div>
-          <p>Desktop shell for Windows 10 and 11, 64-bit. Sign in, then press F10.</p>
-          <p class="file">synth-external.exe &middot; 958 KB</p>
-          <a class="btn btn-primary" href="downloads/synth-external.exe" download>Download External</a>
-        </article>
+    <div class="hero">
+      <h1>Synth<span>.</span></h1>
+      <div class="downloads">
+        <a class="btn btn-primary" href="downloads/ofx.Template.dll" download>Download Menu <span class="ver">v1.2.1</span></a>
+        <a class="btn btn-primary" href="downloads/synth-external.exe" download>Download External <span class="ver">v1.3.0</span></a>
+      </div>
+      <div>
+        <a class="btn btn-discord" href="https://discord.gg/synthreborn" target="_blank" rel="noopener">Discord</a>
       </div>
     </div>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap">
-      <p class="footer-note">Synth is not affiliated with, associated with, or endorsed by Another Axiom or Gorilla Tag.</p>
-    </div>
+    <p>Synth is not affiliated with, associated with, or endorsed by Another Axiom or Gorilla Tag.</p>
   </footer>
 </body>
 </html>
