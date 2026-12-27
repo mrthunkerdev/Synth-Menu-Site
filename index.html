@@ -46,6 +46,22 @@
     a { color: inherit; text-decoration: none; }
     a:focus-visible { outline: 2px solid var(--logo-pink); outline-offset: 4px; }
 
+    main,
+    .site-footer { position: relative; z-index: 1; }
+
+    /* subtle monochrome dot matrix fading out toward the edges */
+    .bg {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      background-image: radial-gradient(rgba(255, 255, 255, 0.14) 1px, transparent 1.4px);
+      background-size: 28px 28px;
+      background-position: center;
+      -webkit-mask-image: radial-gradient(ellipse 78% 74% at 50% 45%, #000 18%, transparent 86%);
+      mask-image: radial-gradient(ellipse 78% 74% at 50% 45%, #000 18%, transparent 86%);
+    }
+
     main {
       flex: 1;
       display: flex;
@@ -67,7 +83,9 @@
       font-size: clamp(5rem, 18vw, 11.5rem);
       font-weight: 800;
       letter-spacing: -0.065em;
-      line-height: 0.86;
+      line-height: 1;
+      padding-bottom: 0.16em;
+      margin-bottom: -0.04em;
       background: linear-gradient(108deg, #5060ec 0%, #6c58e7 16%, #8b45da 32%, #b337bd 48%, #d9439c 62%, #e75b8f 74%, #f88d7d 88%, #faa363 100%);
       -webkit-background-clip: text;
       background-clip: text;
@@ -75,7 +93,7 @@
     }
 
     .tagline {
-      margin: 22px 0 0;
+      margin: 12px 0 0;
       color: var(--muted);
       font-size: 15px;
       font-weight: 500;
@@ -197,6 +215,8 @@
   </style>
 </head>
 <body>
+  <div class="bg" aria-hidden="true"></div>
+
   <main>
     <div class="hero">
       <h1>Synth.</h1>
