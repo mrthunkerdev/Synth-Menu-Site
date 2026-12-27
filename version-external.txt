@@ -1,0 +1,2 @@
+1.3.0
+url=https://synthmenu.lol/downloads/synth-external.exe

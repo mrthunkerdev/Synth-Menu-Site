@@ -152,6 +152,14 @@
     .btn-download:not(.is-disabled):hover::before { opacity: 1; }
     .btn-download:not(.is-disabled):active { transform: translateY(0); }
     .btn-download.is-disabled { cursor: default; }
+    .btn-download.is-disabled:hover {
+      transform: translateY(-2px);
+      background: rgba(255, 255, 255, 0.095);
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.35),
+        inset 0 -18px 28px rgba(255, 255, 255, 0.035);
+    }
+    .btn-download.is-disabled:hover::before { opacity: 1; }
 
     .btn-label { font-size: 15.5px; font-weight: 650; letter-spacing: -0.015em; color: #fff; }
     .btn-version {
@@ -167,22 +175,23 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      padding: 9px 22px;
-      border-radius: 999px;
-      border: 1px solid rgba(80, 96, 236, 0.42);
-      background: rgba(80, 96, 236, 0.14);
+      width: 46px;
+      height: 46px;
+      padding: 0;
+      border-radius: 50%;
+      border: 1px solid rgba(80, 96, 236, 0.46);
+      background: rgba(80, 96, 236, 0.16);
       -webkit-backdrop-filter: blur(18px) saturate(150%);
       backdrop-filter: blur(18px) saturate(150%);
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14);
-      color: #dfe2ff;
-      font-size: 13px;
-      font-weight: 600;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16);
+      color: #aeb7ff;
       transition: color 0.18s ease, background 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
     }
+    .discord svg { width: 23px; height: 23px; display: block; fill: currentColor; }
     .discord:hover {
-      color: #fff;
-      background: rgba(80, 96, 236, 0.28);
-      border-color: rgba(124, 138, 255, 0.66);
+      color: #ffffff;
+      background: rgba(80, 96, 236, 0.32);
+      border-color: rgba(124, 138, 255, 0.7);
       transform: translateY(-1px);
     }
 
@@ -196,6 +205,16 @@
       line-height: 1.6;
     }
     .site-footer p { margin: 0; }
+    .online {
+      position: absolute;
+      left: 24px;
+      bottom: 26px;
+      color: rgba(248, 246, 252, 0.44);
+      font-size: 12px;
+      line-height: 1.6;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
 
     @media (max-width: 640px) {
       main { padding: 36px 18px 20px; }
@@ -204,6 +223,7 @@
       .actions { margin-top: 30px; flex-direction: column; gap: 10px; }
       .btn-download { width: 100%; min-width: 0; }
       .site-footer { padding-bottom: 20px; font-size: 11.5px; }
+      .online { position: static; display: block; margin-bottom: 8px; }
     }
 
     @media (max-height: 560px) and (min-width: 641px) {
@@ -233,12 +253,34 @@
         </a>
       </div>
 
-      <a class="discord" href="https://discord.gg/synthreborn" target="_blank" rel="noopener">Discord</a>
+      <a class="discord" href="https://discord.gg/synthreborn" target="_blank" rel="noopener" aria-label="Discord" title="Discord">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.21 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.21 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9467 2.4189-2.1568 2.4189Z"/></svg>
+      </a>
     </div>
   </main>
 
   <footer class="site-footer">
+    <span class="online">Online Users: <span id="online-count">0</span></span>
     <p>Synth is not affiliated with, associated with, or endorsed by Another Axiom or Gorilla Tag.</p>
   </footer>
+
+  <script>
+    (() => {
+      const el = document.getElementById("online-count");
+      if (!el) return;
+      const update = () => {
+        fetch("https://synthmenu-api.tsundererat.workers.dev/online", { cache: "no-store" })
+          .then((r) => (r.ok ? r.json() : null))
+          .then((data) => {
+            if (data && Number.isFinite(Number(data.online))) {
+              el.textContent = String(Number(data.online));
+            }
+          })
+          .catch(() => {});
+      };
+      update();
+      setInterval(update, 10000);
+    })();
+  </script>
 </body>
 </html>
