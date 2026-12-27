@@ -269,7 +269,7 @@
       const el = document.getElementById("online-count");
       if (!el) return;
       const update = () => {
-        fetch("https://synthmenu-api.tsundererat.workers.dev/online", { cache: "no-store" })
+        fetch("https://synthmenu-api.pages.dev/online", { cache: "no-store" })
           .then((r) => (r.ok ? r.json() : null))
           .then((data) => {
             if (data && Number.isFinite(Number(data.online))) {
