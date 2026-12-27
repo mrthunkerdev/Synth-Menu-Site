@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Synth</title>
-  <meta name="description" content="Synth — Gorilla Tag mod menu and Synth External.">
-  <meta name="theme-color" content="#0b0811">
+  <title>Synth — Gorilla Tag mod menu</title>
+  <meta name="description" content="Synth Reborn and Synth External — downloads, features and updates.">
+  <meta name="theme-color" content="#09080d">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -14,33 +14,148 @@
 <body>
   <header class="site-header">
     <div class="wrap nav">
-      <a class="brand" href="index.html">Synth</a>
-      <nav class="nav-links">
-        <a class="active" href="index.html">Home</a>
-        <a href="features.html">Features</a>
-        <a href="updates.html">Updates</a>
-        <a href="downloads.html">Downloads</a>
-      </nav>
+      <a class="brand" href="#top">Synth<span>.</span></a>
+      <div class="nav-right">
+        <nav class="nav-links">
+          <a href="#downloads">Downloads</a>
+          <a href="#features">Features</a>
+          <a href="#updates">Updates</a>
+        </nav>
+        <a class="btn btn-secondary btn-sm" href="https://discord.gg/synthreborn" target="_blank" rel="noopener">Discord</a>
+      </div>
     </div>
   </header>
 
-  <main class="wrap">
-    <h1>Synth</h1>
-    <p class="lead">A Gorilla Tag mod menu and desktop shell, kept simple.</p>
-    <div class="buttons">
-      <a class="btn btn-primary" href="downloads.html">Download</a>
-      <a class="btn btn-secondary" href="features.html">Features</a>
-    </div>
-    <div class="meta">
-      <span>Synth Reborn <strong>v1.2.1</strong></span>
-      <span>Synth External <strong>v1.3.0</strong></span>
-    </div>
+  <main id="top">
+    <section class="wrap hero">
+      <p class="eyebrow">Gorilla Tag mod menu</p>
+      <h1>Synth</h1>
+      <p class="lead">A clean Gorilla Tag mod menu paired with a simple desktop shell. Built to stay out of the way.</p>
+      <div class="buttons">
+        <a class="btn btn-primary" href="#downloads">Download</a>
+        <a class="btn btn-secondary" href="https://discord.gg/synthreborn" target="_blank" rel="noopener">Join Discord</a>
+      </div>
+      <div class="meta">
+        <span>Synth Reborn <strong>v1.2.1</strong></span>
+        <span>Synth External <strong>v1.3.0</strong></span>
+      </div>
+    </section>
+
+    <section class="wrap section" id="downloads">
+      <div class="section-head">
+        <p class="eyebrow">Downloads</p>
+        <h2>Latest builds</h2>
+        <p>Both files are hosted right here and always match the current release.</p>
+      </div>
+      <div class="download-grid">
+        <article class="download-card">
+          <div class="card-top">
+            <h3>Synth Reborn</h3>
+            <span class="version">v1.2.1</span>
+          </div>
+          <p>In-game menu for Gorilla Tag. Install BepInEx, drop the DLL into your plugins folder and launch the game.</p>
+          <p class="file">ofx.Template.dll &middot; 870 KB</p>
+          <a class="btn btn-primary" href="downloads/ofx.Template.dll" download>Download Menu</a>
+        </article>
+        <article class="download-card">
+          <div class="card-top">
+            <h3>Synth External</h3>
+            <span class="version">v1.3.0</span>
+          </div>
+          <p>Desktop shell for Windows 10 and 11, 64-bit. Run the file, sign in at the login gate, then press F10.</p>
+          <p class="file">synth-external.exe &middot; 958 KB</p>
+          <a class="btn btn-primary" href="downloads/synth-external.exe" download>Download External</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" id="features">
+      <div class="section-head">
+        <p class="eyebrow">Features</p>
+        <h2>What's inside</h2>
+      </div>
+      <div class="features-grid">
+        <div class="feature-group">
+          <h3>Synth Reborn</h3>
+          <div class="feature-row">
+            <span class="name">Onyx UI</span>
+            <p class="desc">Wrist menu and resizable panel with seven colour themes, search, keybinds and sliders.</p>
+          </div>
+          <div class="feature-row">
+            <span class="name">Movement</span>
+            <p class="desc">Fly, WASD flight, platforms, no-clip, no-slip, long arms and speed boosts.</p>
+          </div>
+          <div class="feature-row">
+            <span class="name">Room tools</span>
+            <p class="desc">Create and join rooms, switch regions, open hidden rooms and edit master room properties.</p>
+          </div>
+          <div class="feature-row">
+            <span class="name">Crash and lag</span>
+            <p class="desc">Crash Gun, Crash All, Master Crash Gun, Lag Gun, Lag All and stutter controls.</p>
+          </div>
+          <div class="feature-row">
+            <span class="name">Visuals</span>
+            <p class="desc">ESP, chams, nametags, tracers, glow, first and third person, and player status.</p>
+          </div>
+        </div>
+        <div class="feature-group">
+          <h3>Synth External</h3>
+          <div class="feature-row">
+            <span class="name">Desktop shell</span>
+            <p class="desc">Compact Windows window with a clean tab layout and an F10 menu toggle.</p>
+          </div>
+          <div class="feature-row">
+            <span class="name">Login gate</span>
+            <p class="desc">Account sign-in before the shell loads, with local encrypted credential storage.</p>
+          </div>
+          <div class="feature-row">
+            <span class="name">Self-updater</span>
+            <p class="desc">Checks the version manifest on launch and keeps the shell current.</p>
+          </div>
+          <div class="feature-row">
+            <span class="name">Injection kit</span>
+            <p class="desc">Single-instance launch, built-in injector and process hider.</p>
+          </div>
+          <div class="feature-row">
+            <span class="name">Guards</span>
+            <p class="desc">TLS guard, antidump, configs and an F1 self-destruct hotkey.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section" id="updates">
+      <div class="section-head">
+        <p class="eyebrow">Updates</p>
+        <h2>Recent releases</h2>
+      </div>
+      <div class="update-list">
+        <div class="update-row">
+          <h3>Synth Reborn v1.2.1</h3>
+          <p>Room Properties editor, rebuilt Crash Gun and Master Crash Gun, and cleaned-up menus.</p>
+          <span class="date">December 26, 2026</span>
+        </div>
+        <div class="update-row">
+          <h3>Synth External v1.3.0</h3>
+          <p>New shell UI, login gate, self-updater, status view, F1 self-destruct key and injection fixes.</p>
+          <span class="date">December 26, 2026</span>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <span>Synth</span>
-      <span>Not affiliated with Another Axiom or Gorilla Tag.</span>
+    <div class="wrap">
+      <div class="footer-top">
+        <a class="brand" href="#top">Synth<span>.</span></a>
+        <div class="footer-links">
+          <a href="#downloads">Downloads</a>
+          <a href="#features">Features</a>
+          <a href="#updates">Updates</a>
+          <a href="https://discord.gg/synthreborn" target="_blank" rel="noopener">Discord</a>
+        </div>
+      </div>
+      <p class="footer-note">Synth is not affiliated with, associated with, or endorsed by Another Axiom or Gorilla Tag.</p>
     </div>
   </footer>
 </body>
